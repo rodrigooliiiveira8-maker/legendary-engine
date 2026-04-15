@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <title>G&amp;F Pizzaria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <!--Logo -->
+<img src="logo.png" class="Logo" alt="Logo G&F Pizzaria">
+        <h1>G&F Pizzaria 🍕</h1>
+
+        <!--Sobre Nós -->
+        <p>A melhor pizza da região!</p>
+    </header>
+
+    <main>
+        <!--Cards-->
+        <section class="card">
+            <h2>Sobre nós</h2>
+            <p>Pizzas feitas com amor e ingredientes de qualidade!</p>
+        </section>
+
+        <section class="card">
+            <h2>🍕 Cardápio</h2>
+
+            <h3>Pizzas Salgadas</h3>
+            <div class="grid">
+
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" alt="Calabresa">
+                    <p><b>Calabresa</b><br>R$ 35</p>
+                </div>
+
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Frango com Catupiry">
+                    <p><b>Frango c/ Catupiry</b><br>R$ 40</p>
+                </div>
+
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1548365328-9f547fb0953c" alt="Portuguesa">
+                    <p><b>Portuguesa</b><br>R$ 42</p>
+                </div>
+
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47" alt="Quatro Queijos">
+                    <p><b>Quatro Queijos</b><br>R$ 45</p>
+                </div>
+
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" alt="Carne">
+                    <p><b>Carne</b><br>R$ 35</p>
+                </div>
+
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" alt="Frango">
+                    <p><b>Frango</b><br>R$ 35</p>
+                </div>
+
+            </div>
+
+            <h3>🍫 Pizzas Doces</h3>
+            <div class="grid">
+
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707" alt="Chocolate">
+                    <p><b>Chocolate</b><br>R$ 30</p>
+                </div>
+
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1600891965050-0c3f10d9fbbf" alt="Chocolate com Morango">
+                    <p><b>Chocolate c/ Morango</b><br>R$ 35</p>
+                </div>
+
+            </div>
+        </section>
+        <!--Pedidos-->
+        <section class="card">
+            <h2>📦 Fazer Pedido</h2>
+
+            <form id="pedidoForm">
+
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" placeholder="Seu nome completo"><br><br>
+
+                <label for="endereco">Endereço:</label><br>
+                <input type="text" id="endereco" placeholder="Rua, número, complemento"><br><br>
+
+                <label for="bairro">Bairro:</label><br>
+                <select id="bairro" required>
+                    <option value="">Selecione seu bairro...</option>
+                    <option value="cajazeiras">Cajazeiras</option>
+                    <option value="aguas_claras">Águas Claras</option>
+                    <option value="centro">Centro</option>
+                </select><br><br>
+
+                <h3>🍕 Pizzas</h3>
+
+                <div class="campo">
+                    <label for="tamanho">Escolha o tamanho:</label>
+                    <select id="tamanho" class="select-tamanho">
+                        <option value="">Selecione...</option>
+                        <option value="Grande">Grande (9 fatias + até 3 sabores)</option>
+                    </select>
+                </div>
+
+                <h3>Sabores (escolha até 3)</h3>
+
+                <!--Sabores -->
+                <label><input type="checkbox" class="sabor" value="Calabresa"> Calabresa</label><br>
+                <label><input type="checkbox" class="sabor" value="Frango com Catupiry"> Frango com Catupiry</label><br>
+                <label><input type="checkbox" class="sabor" value="Portuguesa"> Portuguesa</label><br>
+                <label><input type="checkbox" class="sabor" value="Quatro Queijos"> Quatro Queijos</label><br>
+                <label><input type="checkbox" class="sabor" value="Carne"> Carne</label><br>
+                <label><input type="checkbox" class="sabor" value="Frango"> Frango</label><br>
+                <label><input type="checkbox" class="sabor" value="Atum"> Atum</label><br>
+                <label><input type="checkbox" class="sabor" value="Bacon"> Bacon</label><br>
+
+                <br>
+
+                <label for="saboresExtra">Outros sabores desejados:</label><br>
+                <input type="text" id="saboresExtra" placeholder="Ex: Margherita, Pepperoni..."><br><br>
+
+                <h3>Outros Produtos</h3>
+                <!--Bolo de Pote-->
+                <label>
+                    <input type="checkbox" id="checkBolo">
+                    Bolo de Pote
+                </label><br>
+                <input type="text" id="saborBolo" placeholder="Sabor (ex: chocolate com coco...)">
+                <input type="number" id="qtdBolo" min="0" value="0"><br><br>
+                <!--    Kit de Pizza Brotinho-->
+                <label>
+                    <input type="checkbox" id="checkKit">
+                    Kit de Pizza Brotinho
+                </label><br>
+                <input type="number" id="qtdKit" min="0" value="0"><br><br>
+                <!--Pizza Brotinho Unidade-->
+                <label>
+                    <input type="checkbox" id="checkUnitario">
+                    Pizza Brotinho Unidade
+                </label><br>
+                <input type="text" id="saborUnitario" placeholder="Sabor (ex: Frango com Catupiry...)">
+                <input type="number" id="qtdUnitario" min="0" value="0"><br><br>
+                <!--Pastel-->
+                <label>
+                    <input type="checkbox" id="checkPastel">
+                    10 Pastéis
+                </label><br>
+                <input type="text" id="saborPastel" placeholder="Sabor (ex: Carne com Queijo...)">
+                <input type="number" id="qtdPastel" min="0" value="0"><br><br>
+
+                <button type="submit">Enviar Pedido</button>
+
+                <h3>Total: R$ <span id="total">0.00</span></h3>
+                <p>🚚 Entrega: R$ <span id="entrega">0</span></p>
+
+            </form>
+        </section>
+
+    </main>
+<!--Contato-->
+<footer>
+    <h3>Contato</h3>
+    <p>(71) 98832-9884</p>
+    <p>(71) 99365-6073</p>
+
+    <a href="https://www.instagram.com/gfpizza_/" target="_blank" class="instagram-btn">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <h3>Endereço</h3>
+    <p>Cajazeiras XI - Salvador - BA</p>
+
+    <h3>Pagamento</h3>
+    <img src="pix.png" alt="Pix">
+    <img src="dinheiro.png" alt="Dinheiro">
+    <img src="elo-debito.png" alt="Elo Débito">
+    <img src="master.png" alt="Mastercard">
+
+    <p>© 2026 G&F Pizzaria</p>
+</footer>
+<!--WhatApp-->
+    <a href="https://wa.me/5571993656073?text=Olá, quero pedir uma pizza? 🍕" class="whatsapp" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
